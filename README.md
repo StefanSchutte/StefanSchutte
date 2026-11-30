@@ -1,111 +1,67 @@
-
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/stefan-schutte-668578292/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stefan.schutte/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCPkJAECROt6Wqdns2yD4msw)
-[![Email](https://img.shields.io/badge/Email-stefanschutte@icloud.com-blue?style=for-the-badge)](mailto:stefanschutte@icloud.com)
-
-
+# Hi, I'm Stefan.
+ 
+**Full-stack .NET developer** building enterprise and fintech systems with C#, .NET, Blazor and SQL Server, with React and Next.js on the front end. Originally from South Africa, now based in South Korea and working remotely.
+ 
+[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=netlify&logoColor=white)](https://my-website-stefan-schutte.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stefan-schutte-668578292/)
+[![Email](https://img.shields.io/badge/Email-stefanschutte@icloud.com-555555?style=flat-square&logo=maildotru&logoColor=white)](mailto:stefanschutte@icloud.com)
+ 
 ---
-
-
-
-## As an enthusiastic and dedicated Software Developer, I bring a unique blend of academic excellence, diverse professional experiences, and a relentless commitment to continuous learning. My foundation in Communication Science, coupled with practical skills honed at CodeSpace Academy and Udemy courses, positions me as a versatile individual ready to make a meaningful impact in the dynamic field of software development.
-
-
-
-
-
-### Table of Contents
-
-[![Projects](https://img.shields.io/badge/Projects-282A36?style=for-the-badge)](#projects)
-[![Tech Stack](https://img.shields.io/badge/Tech_Stack-282A36?style=for-the-badge)](#tech-stack)
-[![Contact](https://img.shields.io/badge/Contact-282A36?style=for-the-badge)](#contact-me)
-
+ 
+## What I do
+ 
+- 💼 Develop and maintain enterprise software at **Cware**, with a strong focus on fintech
+- 🏗️ Work across the whole stack: C# / .NET 8 and 9 services, Blazor Server apps, SQL Server databases, and React / Next.js front ends
+- 🌏 Work remotely across time zones (KST, with a South African team)
+- 🎓 B.A. Communication Science (University of the Free State), plus software development training at CodeSpace Academy
 ---
-
-### Projects
-
-| Project | Description | Tech Stack | Links |
-|---------|------------|------------|-------|
-| **Personal Website** | My personal Website. | ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D)  | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/my-portfolio-resume-project) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://my-website-stefan-schutte.netlify.app) |
-| **Ubuntu Music Player** | A GTK3-based music player for Ubuntu with support for multiple audio formats, metadata display, and playlist management. Features include playback controls, shuffle/repeat options, and a clean user interface. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GTK](https://img.shields.io/badge/GTK-4A86CF?style=flat-square&logo=gtk&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/ubuntu-music-player) |
-| **Shopping List** | A modern shopping list application with user authentication, real-time updates, and advanced filtering options. | ![Next JS](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/shopping-list-next) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://shopping-list-next-woad.vercel.app/) |
-| **Gemini AI Chatbot** | A modern AI chatbot with web search capabilities, authentication, and chat history. Features include advanced routing, server components, and real-time chat interface. Built using the Vercel AI SDK and Google's Gemini Pro model. | ![Next JS](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/gemini-ai-chatbot) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://gemini-ai-chatbot-tau-tan.vercel.app/) |
-| **Video Upload Platform** | A desktop video platform built with Nextron that allows users to upload, view, rate, and review video content. Features include AWS S3 integration for storage, authentication system, and a comprehensive rating & review system. | ![Next JS](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![Nextron](https://img.shields.io/badge/Nextron-47848F?style=flat-square&logo=electron&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/nextron-assessment-odin-vr) |
-| **Digital Resume** | My personal Resume, where I used HTML and CSS to create my own personalized CV. | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/STESCH302_FTO2308_GroupC_Stefan-Schutte_ITW_Final_Digital_Resume) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://stefanschutte-digital-resume.netlify.app/) |
-| **Podcast App** | My final capstone project for CodeSpace, where I used React to build a Podcast App. | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/STESCH302_FTO2308_GroupA2_Stefan-Schutte_DWACapstone) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://podcasted-podcast-app.netlify.app/) |
-| **Book Connect** | Interactive Web App where I applied JavaScript to achieve required functionality. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/STESCH302_FTO2308_GroupB2_Stefan_Schutte_IWACapstone) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://bookconnect-app-js.netlify.app/) |
-| **Restaurantly** | An app where you can search for information on restaurants. I created it while learning Nuxt and do not own this project, it was used for learning. | ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D) ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00C58E?style=flat-square&logo=nuxt.js&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Restaurant_Info_App) |
-| **Mapty** | An app that tracks a users running/cycling activities. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Mapty) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mapty-stafan.netlify.app/) |
-| **Quote Generator** | This quote generator app is a simple web application designed to display and share random quotes. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/quote-generator) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://stefans-quote-generator.netlify.app/) |
-| **Unsplash API Infinite Scroll** | This is a simple web application that leverages the Unsplash API to display an infinite scroll of random images. The application dynamically loads more images as the user scrolls down the page. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![API](https://img.shields.io/badge/API-0080FF?style=flat-square&logo=api&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Unsplash_API_Infinite_Scroll_/tree/master) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://stefan-unsplash-api-infinite-scroll.netlify.app/) |
-| **NASA API Pictures** | This web application utilizes the NASA API to showcase a curated collection of astronomy-related images, including the NASA Picture of the Day. Users can explore these images, add their favorites to a personalized collection, and remove them as needed. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![API](https://img.shields.io/badge/API-0080FF?style=flat-square&logo=api&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/NASA_API_Pictures_) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://nasa-api-pictures-apod.netlify.app/) |
-| **Rock Spock Game** | This web application allows users to play the popular "Rock Paper Scissors Lizard Spock" game against the computer. The game features an engaging interface with icons representing different choices, and the winner is determined based on the classic rules of the game. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Rock_Paper_Scissors_Lizard_Spock_Game) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://spock-rock-game-stefan.netlify.app/) |
-| **Kanban Board** | This project is a simple Kanban Board implemented using HTML, CSS, and JavaScript, featuring drag-and-drop functionality for managing tasks across different stages. The board is divided into columns representing the task status: Backlog, Progress, Complete, and On-hold. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Kanban_Board) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://kanban-board-drag-n-drop.netlify.app/) |
-| **Bookmark App** | Bookmark App is a simple web application that allows users to manage and save bookmarks for their favorite websites. Users can add, delete, and visit bookmarks with ease. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Bookkeeper_Application) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://bookmark-app-stefan.netlify.app/) |
-| **Paint Clone** | A simple web-based painting application that allows users to draw, erase, change brush sizes, and manipulate colors. The application provides features such as saving and loading the canvas from local storage, clearing the canvas, and downloading the created artwork as an image file. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML Canvas](https://img.shields.io/badge/Canvas-E34F26?style=flat-square&logo=html5&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Paint_Clone) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://paint-clone-stefan.netlify.app/) |
-| **Bankist** | This project is a minimalist banking website called Bankist. It is a static website created using HTML, CSS, and JavaScript. The website showcases various sections, including features, operations, testimonials, and a sign-up section. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | [![GitHub](https://img.shields.io/badge/Code-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/StefanSchutte/Bankist_app) [![Live](https://img.shields.io/badge/Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://bankist-dom-stefan.netlify.app/?) |
-
+ 
+## Tech stack
+ 
+![Tech stack](https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,vue,tailwind,postgres,docker,git,linux&perline=12)
+ 
+| Area | Tools |
+|------|-------|
+| **Backend** | C#, .NET 8 / 9, Blazor Server, Entity Framework |
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind CSS |
+| **Data** | SQL Server, PostgreSQL, Supabase |
+| **Tooling** | Git, GitHub, Docker, Vercel, Netlify, Vite, Figma |
+| **Also** | Python (GTK), Electron / Nextron, AWS S3, Linux (Ubuntu) |
+| **Editors** | Rider, Visual Studio, VS Code, WebStorm |
+ 
 ---
+ 
+## Featured projects
+ 
+| Project | What it is | Stack | Links |
+|---------|------------|-------|-------|
+| **Gemini AI Chatbot** | AI chatbot with web search, authentication and saved chat history, built on the Vercel AI SDK and Google Gemini. | Next.js · TypeScript · Tailwind | [Code](https://github.com/StefanSchutte/gemini-ai-chatbot) · [Live](https://gemini-ai-chatbot-tau-tan.vercel.app/) |
+| **Shopping List** | Shopping list app with user accounts, real-time updates and filtering. | Next.js · TypeScript · Supabase · Tailwind | [Code](https://github.com/StefanSchutte/shopping-list-next) · [Live](https://shopping-list-next-woad.vercel.app/) |
+| **Video Upload Platform** | Desktop app for uploading, viewing, rating and reviewing videos, with S3 storage and authentication. | Nextron · Next.js · AWS S3 · Tailwind | [Code](https://github.com/StefanSchutte/nextron-assessment-odin-vr) |
+| **Ubuntu Music Player** | Native GTK3 music player with multi-format playback, metadata display, playlists, shuffle and repeat. | Python · GTK3 | [Code](https://github.com/StefanSchutte/ubuntu-music-player) |
+| **Podcast App** | Podcast browsing and listening app, built as my CodeSpace capstone. | React · Tailwind | [Code](https://github.com/StefanSchutte/STESCH302_FTO2308_GroupA2_Stefan-Schutte_DWACapstone) · [Live](https://podcasted-podcast-app.netlify.app/) |
+| **Personal Website** | My portfolio site. | Vue | [Code](https://github.com/StefanSchutte/my-portfolio-resume-project) · [Live](https://my-website-stefan-schutte.netlify.app) |
+ 
+<details>
+<summary><b>Earlier learning projects</b> (JavaScript fundamentals, APIs, DOM)</summary>
+<table>
+<tr><th>Project</th><th>What it is</th><th>Links</th></tr>
+<tr><td><b>Book Connect</b></td><td>Interactive book browsing app (CodeSpace JS capstone).</td><td><a href="https://github.com/StefanSchutte/STESCH302_FTO2308_GroupB2_Stefan_Schutte_IWACapstone">Code</a> · <a href="https://bookconnect-app-js.netlify.app/">Live</a></td></tr>
+<tr><td><b>Mapty</b></td><td>Map-based tracker for running and cycling workouts.</td><td><a href="https://github.com/StefanSchutte/Mapty">Code</a> · <a href="https://mapty-stafan.netlify.app/">Live</a></td></tr>
+<tr><td><b>Bankist</b></td><td>Static marketing site for a fictional bank, focused on DOM interactions.</td><td><a href="https://github.com/StefanSchutte/Bankist_app">Code</a> · <a href="https://bankist-dom-stefan.netlify.app/">Live</a></td></tr>
+<tr><td><b>NASA API Pictures</b></td><td>Browse NASA's Astronomy Picture of the Day and save favourites.</td><td><a href="https://github.com/StefanSchutte/NASA_API_Pictures_">Code</a> · <a href="https://nasa-api-pictures-apod.netlify.app/">Live</a></td></tr>
+<tr><td><b>Unsplash Infinite Scroll</b></td><td>Infinite scroll gallery powered by the Unsplash API.</td><td><a href="https://github.com/StefanSchutte/Unsplash_API_Infinite_Scroll_/tree/master">Code</a> · <a href="https://stefan-unsplash-api-infinite-scroll.netlify.app/">Live</a></td></tr>
+<tr><td><b>Kanban Board</b></td><td>Drag-and-drop task board with Backlog, Progress, Complete and On-hold columns.</td><td><a href="https://github.com/StefanSchutte/Kanban_Board">Code</a> · <a href="https://kanban-board-drag-n-drop.netlify.app/">Live</a></td></tr>
+<tr><td><b>Paint Clone</b></td><td>Canvas drawing app with brushes, eraser, local save and image export.</td><td><a href="https://github.com/StefanSchutte/Paint_Clone">Code</a> · <a href="https://paint-clone-stefan.netlify.app/">Live</a></td></tr>
+<tr><td><b>Bookmark App</b></td><td>Save, visit and delete website bookmarks.</td><td><a href="https://github.com/StefanSchutte/Bookkeeper_Application">Code</a> · <a href="https://bookmark-app-stefan.netlify.app/">Live</a></td></tr>
+<tr><td><b>Rock Paper Scissors Lizard Spock</b></td><td>The extended classic, played against the computer.</td><td><a href="https://github.com/StefanSchutte/Rock_Paper_Scissors_Lizard_Spock_Game">Code</a> · <a href="https://spock-rock-game-stefan.netlify.app/">Live</a></td></tr>
+<tr><td><b>Quote Generator</b></td><td>Random quotes with one-click sharing.</td><td><a href="https://github.com/StefanSchutte/quote-generator">Code</a> · <a href="https://stefans-quote-generator.netlify.app/">Live</a></td></tr>
+<tr><td><b>Digital Resume</b></td><td>My CV built in plain HTML and CSS.</td><td><a href="https://github.com/StefanSchutte/STESCH302_FTO2308_GroupC_Stefan-Schutte_ITW_Final_Digital_Resume">Code</a> · <a href="https://stefanschutte-digital-resume.netlify.app/">Live</a></td></tr>
+<tr><td><b>Restaurantly</b></td><td>Restaurant search app, built while following a Nuxt course.</td><td><a href="https://github.com/StefanSchutte/Restaurant_Info_App">Code</a></td></tr>
+</table>
+</details>
 
-
-
-### Tech Stack:
-
-#### Languages:
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-#### Frameworks/Libraries:
-![React](https://img.shields.io/badge/REACT-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Nextron](https://img.shields.io/badge/Nextron-black?style=for-the-badge&logo=electron&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00C58E?style=for-the-badge&logo=nuxt.js&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/BOOTSTRAP-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TAILWINDCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=.net&logoColor=white)
-
-#### Other:
-![Git](https://img.shields.io/badge/GIT-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Netlify](https://img.shields.io/badge/NETLIFY-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Vite](https://img.shields.io/badge/VITE-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Supabase](https://img.shields.io/badge/SUPABASE-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-
-#### UI/UX Design:
-![Figma](https://img.shields.io/badge/FIGMA-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-#### IDEs/Editors:
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![WebStorm](https://img.shields.io/badge/WebStorm-000000.svg?style=for-the-badge&logo=webstorm&logoColor=white)
-![Rider](https://img.shields.io/badge/Rider-000000.svg?style=for-the-badge&logo=rider&logoColor=white)
-
----
-
-
-### CONTACT ME:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/stefan-schutte-668578292/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stefan.schutte/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCPkJAECROt6Wqdns2yD4msw)
-[![Email](https://img.shields.io/badge/Email-stefanschutte@icloud.com-blue?style=for-the-badge)](mailto:stefanschutte@icloud.com)
-
-
-
----
-
-
-**_"Empowering Progress Through Versatility and Passion"_**
+## Get in touch
+ 
+Open to interesting .NET and full-stack work, especially remote. The quickest way to reach me is [email](mailto:stefanschutte@icloud.com) or [LinkedIn](https://www.linkedin.com/in/stefan-schutte-668578292/).
+ 
