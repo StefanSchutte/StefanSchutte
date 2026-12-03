@@ -15,7 +15,7 @@
 
 ## About
 
-Full-stack developer at Cware, where I build and maintain enterprise and fintech software: C# / .NET 8 and 9 services, Blazor Server applications and SQL Server databases, with React and Next.js front ends. I work end to end — APIs, data, authentication and UI — and favour Clean Architecture where it earns its place.
+Full-stack developer at Cware, where I build and maintain enterprise and fintech software: C# / .NET 8 and 9 services, Blazor Server applications and SQL Server databases, with React and Next.js front ends. I work end to end - APIs, data, authentication and UI - and favour Clean Architecture where it earns its place.
 
 I hold a B.A. in Communication Science from the University of the Free State and completed full-stack training at CodeSpace Academy. Before moving into software I worked as a journalist and English teacher, which is why I put genuine care into clear documentation and into explaining technical trade-offs.
 
@@ -25,7 +25,7 @@ I hold a B.A. in Communication Science from the University of the Free State and
 
 | Area | Tools |
 |------|-------|
-| **Backend** | C#, .NET 8 / 9, ASP.NET Core, Blazor Server, Entity Framework Core |
+| **Backend** | C#, .NET 8 / 9 / 10, ASP.NET Core, Blazor Server, Entity Framework Core |
 | **Frontend** | TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind CSS |
 | **Data** | SQL Server, PostgreSQL, Supabase |
 | **Cloud & tooling** | Git, GitHub, Docker, AWS S3, Vercel, Netlify, Vite |
@@ -35,10 +35,11 @@ I hold a B.A. in Communication Science from the University of the Free State and
 
 ## Featured projects
 
-My production work at Cware — fintech and ERP platforms — is held in private repositories, and I am happy to walk through it in conversation. The public projects below show how I build.
+My production work at Cware - fintech and ERP platforms - is held in private repositories, and I am happy to walk through it in conversation. The public projects below show how I build.
 
 | Project | Description | Stack | Links |
 |---------|-------------|-------|-------|
+| **Hangman** | Enterprise-grade, mobile-first Hangman: CEFR-graded word bank, live word APIs with circuit breakers, accessible Next.js UI | Next.js · TypeScript · Tailwind | [Code](https://github.com/StefanSchutte/hangman) · [Live](https://lexicon-gallows.vercel.app/) |
 | **Gemini AI Chatbot** | AI chatbot with web search, authentication and saved chat history, built on the Vercel AI SDK and Google Gemini. | Next.js · TypeScript · Tailwind | [Code](https://github.com/StefanSchutte/gemini-ai-chatbot) · [Live](https://gemini-ai-chatbot-tau-tan.vercel.app/) |
 | **Shopping List** | Shopping list application with user accounts, real-time updates and filtering. | Next.js · TypeScript · Supabase · Tailwind | [Code](https://github.com/StefanSchutte/shopping-list-next) · [Live](https://shopping-list-next-woad.vercel.app/) |
 | **Video Upload Platform** | Desktop application for uploading, viewing, rating and reviewing videos, with S3 storage and authentication. | Nextron · Next.js · AWS S3 · Tailwind | [Code](https://github.com/StefanSchutte/nextron-assessment-odin-vr) |
