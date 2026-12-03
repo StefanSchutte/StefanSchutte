@@ -1,51 +1,56 @@
-# Hi, I'm Stefan
- 
-**Full-stack .NET developer** building enterprise and fintech systems with C#, .NET, Blazor and SQL Server, with React and Next.js on the front end. Originally from South Africa, now based in South Korea and working remotely.
- 
-[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=netlify&logoColor=white)](https://my-website-stefan-schutte.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stefan-schutte-668578292/)
-[![Email](https://img.shields.io/badge/Email-stefanschutte@icloud.com-555555?style=flat-square&logo=maildotru&logoColor=white)](mailto:stefanschutte@icloud.com)
- 
+<h1 align="center">Stefan Schutte</h1>
+
+<p align="center">
+  Full-stack .NET developer building enterprise and fintech systems with C#, .NET, Blazor and SQL Server,<br/>
+  with React and Next.js on the front end. South African, based in South Korea, working remotely across time zones.
+</p>
+
+<p align="center">
+  <a href="https://my-website-stefan-schutte.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/stefan-schutte/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:stefanschutte@icloud.com"><img src="https://img.shields.io/badge/Email-555555?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
+</p>
+
 ---
- 
-## What I do
- 
-- 💼 Develop and maintain enterprise software at **Cware**, with a strong focus on fintech
-- 🏗️ Work across the whole stack: C# / .NET 8 and 9 services, Blazor Server apps, SQL Server databases, and React / Next.js front ends
-- 🌏 Work remotely across time zones (KST, with a South African team)
-- 🎓 B.A. Communication Science (University of the Free State), plus software development training at CodeSpace Academy
+
+## About
+
+Full-stack developer at Cware, where I build and maintain enterprise and fintech software: C# / .NET 8 and 9 services, Blazor Server applications and SQL Server databases, with React and Next.js front ends. I work end to end — APIs, data, authentication and UI — and favour Clean Architecture where it earns its place.
+
+I hold a B.A. in Communication Science from the University of the Free State and completed full-stack training at CodeSpace Academy. Before moving into software I worked as a journalist and English teacher, which is why I put genuine care into clear documentation and into explaining technical trade-offs.
+
 ---
- 
+
 ## Tech stack
- 
-![Tech stack](https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,vue,tailwind,postgres,docker,git,linux&perline=12)
- 
+
 | Area | Tools |
 |------|-------|
-| **Backend** | C#, .NET 8 / 9, Blazor Server, Entity Framework |
+| **Backend** | C#, .NET 8 / 9, ASP.NET Core, Blazor Server, Entity Framework Core |
 | **Frontend** | TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind CSS |
 | **Data** | SQL Server, PostgreSQL, Supabase |
-| **Tooling** | Git, GitHub, Docker, Vercel, Netlify, Vite, Figma |
-| **Also** | Python (GTK), Electron / Nextron, AWS S3, Linux (Ubuntu) |
-| **Editors** | Rider, Visual Studio, VS Code, WebStorm |
- 
+| **Cloud & tooling** | Git, GitHub, Docker, AWS S3, Vercel, Netlify, Vite |
+| **Other** | Python (GTK), Electron / Nextron, Linux (Ubuntu), Figma |
+
 ---
- 
+
 ## Featured projects
- 
-| Project | What it is | Stack | Links |
-|---------|------------|-------|-------|
+
+My production work at Cware — fintech and ERP platforms — is held in private repositories, and I am happy to walk through it in conversation. The public projects below show how I build.
+
+| Project | Description | Stack | Links |
+|---------|-------------|-------|-------|
 | **Gemini AI Chatbot** | AI chatbot with web search, authentication and saved chat history, built on the Vercel AI SDK and Google Gemini. | Next.js · TypeScript · Tailwind | [Code](https://github.com/StefanSchutte/gemini-ai-chatbot) · [Live](https://gemini-ai-chatbot-tau-tan.vercel.app/) |
-| **Shopping List** | Shopping list app with user accounts, real-time updates and filtering. | Next.js · TypeScript · Supabase · Tailwind | [Code](https://github.com/StefanSchutte/shopping-list-next) · [Live](https://shopping-list-next-woad.vercel.app/) |
-| **Video Upload Platform** | Desktop app for uploading, viewing, rating and reviewing videos, with S3 storage and authentication. | Nextron · Next.js · AWS S3 · Tailwind | [Code](https://github.com/StefanSchutte/nextron-assessment-odin-vr) |
+| **Shopping List** | Shopping list application with user accounts, real-time updates and filtering. | Next.js · TypeScript · Supabase · Tailwind | [Code](https://github.com/StefanSchutte/shopping-list-next) · [Live](https://shopping-list-next-woad.vercel.app/) |
+| **Video Upload Platform** | Desktop application for uploading, viewing, rating and reviewing videos, with S3 storage and authentication. | Nextron · Next.js · AWS S3 · Tailwind | [Code](https://github.com/StefanSchutte/nextron-assessment-odin-vr) |
 | **Ubuntu Music Player** | Native GTK3 music player with multi-format playback, metadata display, playlists, shuffle and repeat. | Python · GTK3 | [Code](https://github.com/StefanSchutte/ubuntu-music-player) |
-| **Podcast App** | Podcast browsing and listening app, built as my CodeSpace capstone. | React · Tailwind | [Code](https://github.com/StefanSchutte/STESCH302_FTO2308_GroupA2_Stefan-Schutte_DWACapstone) · [Live](https://podcasted-podcast-app.netlify.app/) |
+| **Podcast App** | Podcast browsing and listening application, built as my CodeSpace capstone. | React · Tailwind | [Code](https://github.com/StefanSchutte/STESCH302_FTO2308_GroupA2_Stefan-Schutte_DWACapstone) · [Live](https://podcasted-podcast-app.netlify.app/) |
 | **Personal Website** | My portfolio site. | Vue | [Code](https://github.com/StefanSchutte/my-portfolio-resume-project) · [Live](https://my-website-stefan-schutte.netlify.app) |
- 
+
 <details>
 <summary><b>Earlier learning projects</b> (JavaScript fundamentals, APIs, DOM)</summary>
+<br/>
 <table>
-<tr><th>Project</th><th>What it is</th><th>Links</th></tr>
+<tr><th>Project</th><th>Description</th><th>Links</th></tr>
 <tr><td><b>Book Connect</b></td><td>Interactive book browsing app (CodeSpace JS capstone).</td><td><a href="https://github.com/StefanSchutte/STESCH302_FTO2308_GroupB2_Stefan_Schutte_IWACapstone">Code</a> · <a href="https://bookconnect-app-js.netlify.app/">Live</a></td></tr>
 <tr><td><b>Mapty</b></td><td>Map-based tracker for running and cycling workouts.</td><td><a href="https://github.com/StefanSchutte/Mapty">Code</a> · <a href="https://mapty-stafan.netlify.app/">Live</a></td></tr>
 <tr><td><b>Bankist</b></td><td>Static marketing site for a fictional bank, focused on DOM interactions.</td><td><a href="https://github.com/StefanSchutte/Bankist_app">Code</a> · <a href="https://bankist-dom-stefan.netlify.app/">Live</a></td></tr>
@@ -61,7 +66,12 @@
 </table>
 </details>
 
+---
+
 ## Get in touch
- 
-Open to interesting .NET and full-stack work, especially remote. The quickest way to reach me is [email](mailto:stefanschutte@icloud.com) or [LinkedIn](https://www.linkedin.com/in/stefan-schutte-668578292/).
- 
+
+Open to interesting .NET and full-stack work, especially remote.
+
+- **Email** — stefanschutte@icloud.com
+- **LinkedIn** — [linkedin.com/in/stefan-schutte](https://www.linkedin.com/in/stefan-schutte/)
+- **Portfolio** — [my-website-stefan-schutte.netlify.app](https://my-website-stefan-schutte.netlify.app)
